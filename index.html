@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abecedario</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="burbujas-contenedor"></div>
+
+    <div class="contenedor">
+        <aside class="menu">
+            <div class="logo">
+                <img src="img/logo.png" alt="Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li class="enlace-menu activo" data-seccion="inicio">
+                        <a href="#"><i class="fa-solid fa-house"></i> Inicio</a>
+                    </li>
+                    <li class="enlace-menu" data-seccion="abecedario">
+                        <a href="#"><i class="fa-solid fa-font"></i> Abecedario</a>
+                    </li>
+                    <li class="enlace-menu" data-seccion="animaciones">
+                        <a href="#"><i class="fa-solid fa-wand-magic-sparkles"></i> Animaciones</a>
+                    </li>
+                    <li class="enlace-menu" data-seccion="juego">
+                        <a href="#"><i class="fa-solid fa-puzzle-piece"></i> Actividades</a>
+                    </li>
+                    <li class="enlace-menu" data-seccion="acerca">
+                        <a href="#"><i class="fa-solid fa-circle-info"></i> Acerca de la app</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="contenido">
+            <h1 class="titulo">A B E C E D A R I O</h1>
+
+            <section id="inicio" class="seccion-app activa">
+                <div class="bienvenida">
+                    <h2>¡Bienvenido!</h2>
+                    <p>Aprende el abecedario de una forma divertida mediante imágenes, sonidos y juegos.</p>
+                </div>
+            </section>
+            <section id="abecedario" class="seccion-app">
+    <div class="contenedor-letras-tres-columnas">
+        
+        <div class="tarjeta-infantil" data-audio="audios/audio_A.mp3">
+            <h1 class="letra-gigante">A</h1>
+            <p class="texto-audio">¡A de Arcoíris!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_B.mp3">
+            <h1 class="letra-gigante">B</h1>
+            <p class="texto-audio">¡B de Barco!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_C.mp3">
+            <h1 class="letra-gigante">C</h1>
+            <p class="texto-audio">¡C de Casa!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_D.mp3">
+            <h1 class="letra-gigante">D</h1>
+            <p class="texto-audio">¡D de Diente!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_E.mp3">
+            <h1 class="letra-gigante">E</h1>
+            <p class="texto-audio">¡E de Escoba!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_F.mp3">
+            <h1 class="letra-gigante">F</h1>
+            <p class="texto-audio">¡F de Foco!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_G.mp3">
+            <h1 class="letra-gigante">G</h1>
+            <p class="texto-audio">¡G de Gato</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_H.mp3">
+            <h1 class="letra-gigante">H</h1>
+            <p class="texto-audio">H de Hilo</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_I.mp3">
+            <h1 class="letra-gigante">I</h1>
+            <p class="texto-audio">¡I de Iguana!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+        <div class="tarjeta-infantil" data-audio="audios/audio_J.mp3">
+            <h1 class="letra-gigante">J</h1>
+            <p class="texto-audio">¡J de Juego!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_K.mp3">
+            <h1 class="letra-gigante">K</h1>
+            <p class="texto-audio">¡K de Koala!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_L.mp3">
+            <h1 class="letra-gigante">L</h1>
+            <p class="texto-audio">L de Libro</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_M.mp3">
+            <h1 class="letra-gigante">M</h1>
+            <p class="texto-audio">¡M de Mesa!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_N.mp3">
+            <h1 class="letra-gigante">N</h1>
+            <p class="texto-audio">¡N de Naranja!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_Ñ.mp3">
+            <h1 class="letra-gigante">Ñ</h1>
+            <p class="texto-audio">¡Ñ de Ñandu!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_O.mp3">
+            <h1 class="letra-gigante">O</h1>
+            <p class="texto-audio">¡O de Oso!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_P.mp3">
+            <h1 class="letra-gigante">P</h1>
+            <p class="texto-audio">¡P de Perro!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_Q.mp3">
+            <h1 class="letra-gigante">Q</h1>
+            <p class="texto-audio">¡Q de Queso!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_R.mp3">
+            <h1 class="letra-gigante">R</h1>
+            <p class="texto-audio">¡R de Rosa!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_S.mp3">
+            <h1 class="letra-gigante">S</h1>
+            <p class="texto-audio">¡S de Sol!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_T.mp3">
+            <h1 class="letra-gigante">T</h1>
+            <p class="texto-audio">¡T de Taza!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_U.mp3">
+            <h1 class="letra-gigante">U</h1>
+            <p class="texto-audio">¡U de Uva!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_V.mp3">
+            <h1 class="letra-gigante">V</h1>
+            <p class="texto-audio">¡V de Vaca!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_W.mp3">
+            <h1 class="letra-gigante">W</h1>
+            <p class="texto-audio">¡W de Wifi!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_X.mp3">
+            <h1 class="letra-gigante">X</h1>
+            <p class="texto-audio">¡X de Xilofono!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_Y.mp3">
+            <h1 class="letra-gigante">Y</h1>
+            <p class="texto-audio">¡Y de Yate!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+
+        <div class="tarjeta-infantil" data-audio="audios/audio_Z.mp3">
+            <h1 class="letra-gigante">Z</h1>
+            <p class="texto-audio">¡Z de Zorro!</p>
+            <button class="btn-reproducir">
+                <i class="fa-solid fa-play"></i> Reproducir Audio
+            </button>
+        </div>
+        </div>
+</section>
+
+            <section id="animaciones" class="seccion-app">
+    <div class="fondo-nubes"></div>
+
+    <div class="contenedor-animaciones-manual">
+        
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_A.mp3">
+            <h1 class="letra-tarjeta-cine">A</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_A.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_B.mp3">
+            <h1 class="letra-tarjeta-cine">B</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_B.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_C.mp3">
+            <h1 class="letra-tarjeta-cine">C</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_C.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_D.mp3">
+            <h1 class="letra-tarjeta-cine">D</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_D.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_E.mp3">
+            <h1 class="letra-tarjeta-cine">E</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_E.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_F.mp3">
+            <h1 class="letra-tarjeta-cine">F</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_F.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_G.mp3">
+            <h1 class="letra-tarjeta-cine">G</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_G.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_H.mp3">
+            <h1 class="letra-tarjeta-cine">H</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_H.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_I.mp3">
+            <h1 class="letra-tarjeta-cine">I</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_I.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_J.mp3">
+            <h1 class="letra-tarjeta-cine">J</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_J.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_K.mp3">
+            <h1 class="letra-tarjeta-cine">K</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_K.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_L.mp3">
+            <h1 class="letra-tarjeta-cine">L</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_L.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_M.mp3">
+            <h1 class="letra-tarjeta-cine">M</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_M.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_N.mp3">
+            <h1 class="letra-tarjeta-cine">N</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_N.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_Ñ.mp3">
+            <h1 class="letra-tarjeta-cine">Ñ</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_Ñ.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_O.mp3">
+            <h1 class="letra-tarjeta-cine">O</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_O.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_P.mp3">
+            <h1 class="letra-tarjeta-cine">P</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_P.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_Q.mp3">
+            <h1 class="letra-tarjeta-cine">Q</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_Q.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_R.mp3">
+            <h1 class="letra-tarjeta-cine">R</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_R.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_S.mp3">
+            <h1 class="letra-tarjeta-cine">S</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_S.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_T.mp3">
+            <h1 class="letra-tarjeta-cine">T</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_T.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_U.mp3">
+            <h1 class="letra-tarjeta-cine">U</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_U.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+        
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_V.mp3">
+            <h1 class="letra-tarjeta-cine">V</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_V.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_W.mp3">
+            <h1 class="letra-tarjeta-cine">W</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_W.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_X.mp3">
+            <h1 class="letra-tarjeta-cine">X</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_X.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_Y.mp3">
+            <h1 class="letra-tarjeta-cine">Y</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_Y.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+
+        <div class="tarjeta-cine-manual" data-audio="audios/audio_Z.mp3">
+            <h1 class="letra-tarjeta-cine">Z</h1>
+            
+            <div class="pantalla-video-manual">
+                <video src="animaciones/animacion_Z.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+            </div>
+
+            <button class="btn-audio-cine-manual">
+                <i class="fa-solid fa-volume-high"></i> ¡Escuchar Sonido Mágico!
+            </button>
+        </div>
+        </div>
+</section>
+            </section>
+
+            <section id="juego" class="seccion-app">
+    <div class="juego-contenedor">
+        <h2 class="instrucciones-juego">🧩 ¡Une cada Letra con su Animación! 🎬</h2>
+        
+        <div class="tablero-juego">
+            
+            <div class="columna-juego" id="columna-letras">
+                <div class="tarjeta-juego item-letra" data-pareja="A">A</div>
+                <div class="tarjeta-juego item-letra" data-pareja="C">C</div>
+                <div class="tarjeta-juego item-letra" data-pareja="B">B</div>
+                <div class="tarjeta-juego item-letra" data-pareja="D">D</div>
+                <div class="tarjeta-juego item-letra" data-pareja="E">E</div>
+                <div class="tarjeta-juego item-letra" data-pareja="F">F</div>
+                <div class="tarjeta-juego item-letra" data-pareja="G">G</div>
+                <div class="tarjeta-juego item-letra" data-pareja="H">H</div>
+                <div class="tarjeta-juego item-letra" data-pareja="I">I</div>
+                <div class="tarjeta-juego item-letra" data-pareja="J">J</div>
+                <div class="tarjeta-juego item-letra" data-pareja="K">K</div>
+                <div class="tarjeta-juego item-letra" data-pareja="L">L</div>
+                <div class="tarjeta-juego item-letra" data-pareja="M">M</div>
+                <div class="tarjeta-juego item-letra" data-pareja="N">N</div>
+                <div class="tarjeta-juego item-letra" data-pareja="Ñ">Ñ</div>
+                <div class="tarjeta-juego item-letra" data-pareja="O">O</div>
+                <div class="tarjeta-juego item-letra" data-pareja="P">P</div>
+                <div class="tarjeta-juego item-letra" data-pareja="Q">Q</div>
+                <div class="tarjeta-juego item-letra" data-pareja="R">R</div>
+                <div class="tarjeta-juego item-letra" data-pareja="S">S</div>
+                <div class="tarjeta-juego item-letra" data-pareja="T">T</div>
+                <div class="tarjeta-juego item-letra" data-pareja="U">U</div>
+                <div class="tarjeta-juego item-letra" data-pareja="V">V</div>
+                <div class="tarjeta-juego item-letra" data-pareja="W">W</div>
+                <div class="tarjeta-juego item-letra" data-pareja="X">X</div>
+                <div class="tarjeta-juego item-letra" data-pareja="Y">Y</div>
+                <div class="tarjeta-juego item-letra" data-pareja="Z">Z</div>
+            </div>
+
+            <div class="columna-juego" id="columna-animaciones">
+                <div class="tarjeta-juego item-animacion" data-pareja="M">
+                    <video src="animaciones/animacion_M.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="N">
+                    <video src="animaciones/animacion_N.mp4" muted loop autoplay></video>
+                </div>  
+                <div class="tarjeta-juego item-animacion" data-pareja="A">
+                    <video src="animaciones/animacion_A.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="X">
+                    <video src="animaciones/animacion_X.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="E">
+                    <video src="animaciones/animacion_E.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="F">
+                    <video src="animaciones/animacion_F.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="R">
+                    <video src="animaciones/animacion_R.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="Y">
+                    <video src="animaciones/animacion_Y.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="C">
+                    <video src="animaciones/animacion_C.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="Z">
+                    <video src="animaciones/animacion_Z.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="P">
+                    <video src="animaciones/animacion_P.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="V">
+                    <video src="animaciones/animacion_V.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="J">
+                    <video src="animaciones/animacion_J.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="W">
+                    <video src="animaciones/animacion_W.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="U">
+                    <video src="animaciones/animacion_U.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="L">
+                    <video src="animaciones/animacion_L.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="Q">
+                    <video src="animaciones/animacion_Q.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="B">
+                    <video src="animaciones/animacion_B.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="H">
+                    <video src="animaciones/animacion_H.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="O">
+                    <video src="animaciones/animacion_O.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="I">
+                    <video src="animaciones/animacion_I.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="K">
+                    <video src="animaciones/animacion_K.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="Ñ">
+                    <video src="animaciones/animacion_Ñ.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="D">
+                    <video src="animaciones/animacion_D.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="G">
+                    <video src="animaciones/animacion_G.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="T">
+                    <video src="animaciones/animacion_T.mp4" muted loop autoplay></video>
+                </div>
+                <div class="tarjeta-juego item-animacion" data-pareja="S">
+                    <video src="animaciones/animacion_S.mp4" muted loop autoplay></video>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+          <section id="acerca" class="seccion-app">
+    <div class="pizarra-info">
+        <div class="decoracion-tiza">✏️</div>
+        
+        <h2>Acerca de la App</h2>
+        
+        <p class="rol-autora"><strong>Autora de la App:</strong> Nefertiti Miranda</p>
+        
+        <div class="pantalla-video-autora">
+            <video src="video/VIDEO ABC KIDS.mp4" controls disablePictureInPicture controlsList="nodownload"></video>
+        </div>
+
+        <div class="creditos">
+            <p class="dedicatoria">Creado con mucho ❤️ para los niños</p>
+            <p>¡Gracias por jugar y aprender conmigo!</p>
+        </div>
+    </div>
+</section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
